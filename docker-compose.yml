@@ -1,0 +1,13 @@
+services:
+  gambit:
+    build: .
+    image: gambit-chess:latest
+    container_name: gambit-chess
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      HOST: "0.0.0.0"
+      # Публичный адрес для ссылок-приглашений (раскомментируйте и укажите свой):
+      # PUBLIC_URL: "https://chess.example.com"

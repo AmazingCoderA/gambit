@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080c0b" />
+    <title>ГАМБИТ — шахматная арена: игра с ботами, битва ботов, онлайн, задачи и анализ</title>
+    <meta
+      name="description"
+      content="ГАМБИТ — бесплатная шахматная арена в браузере: 16 ботов Stockfish 19, битва ботов, онлайн по сети, 13 задач, разбор партий, редактор доски, 10 тем и 16 раскрасок досок. Работает офлайн и на своём сервере."
+    />
+    <meta
+      name="keywords"
+      content="шахматы онлайн, играть в шахматы с компьютером, шахматы с ботом, Stockfish, битва ботов, шахматные задачи, мат в 1 ход, мат в 2 хода, разбор партий, редактор доски, шахматы по локальной сети, React, TypeScript"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="AmazingCoderA" />
+    <link rel="canonical" href="https://amazingcodera.github.io/gambit/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ГАМБИТ" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="ГАМБИТ — шахматная арена нового поколения" />
+    <meta
+      property="og:description"
+      content="16 ботов Stockfish 19 и битва ботов, онлайн-партии, 13 задач, глубокий разбор, редактор доски. Всё в одном приложении — бесплатно и без регистрации."
+    />
+    <meta property="og:url" content="https://amazingcodera.github.io/gambit/" />
+    <meta property="og:image" content="https://amazingcodera.github.io/gambit/docs/screenshots/home.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ГАМБИТ — шахматная арена нового поколения" />
+    <meta
+      name="twitter:description"
+      content="16 ботов Stockfish 19 и битва ботов, онлайн-партии, 13 задач, разбор партий и редактор доски — в браузере."
+    />
+    <meta name="twitter:image" content="https://amazingcodera.github.io/gambit/docs/screenshots/home.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      html, body { margin: 0; background: #080c0b; color: #f3f6ef; }
+      #boot { position: fixed; inset: 0; display: grid; place-items: center; background: #080c0b; z-index: 9999; }
+      #boot span { font: 600 13px/1 'Segoe UI', sans-serif; letter-spacing: .32em; color: #b9f24b; animation: bootPulse 1.4s ease-in-out infinite; }
+      @keyframes bootPulse { 50% { opacity: .35; } }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div id="boot"><span>ГАМБИТ</span></div></div>
+    <noscript>
+      <h1>ГАМБИТ — шахматная арена</h1>
+      <p>
+        Бесплатное шахматное приложение в браузере: игра против 16 ботов Stockfish 19, битва ботов, онлайн-партии по сети, 13 задач (мат в 1
+        и 2 хода, тактика), глубокий разбор партий и редактор доски. Для игры включите JavaScript или установите приложение локально —
+        инструкция в README на GitHub.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

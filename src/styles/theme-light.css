@@ -1,0 +1,122 @@
+/* ==========================================================================
+   ГАМБИТ — light colour mode overrides and cross-theme polish
+   Imported last, so these rules refine the original dark-first stylesheets.
+   ========================================================================== */
+
+/* Cross-theme token usage (helps the non-emerald dark themes too). */
+.insight-best b { color: var(--lime); }
+.win-prob-bar { background: rgba(var(--ink-rgb), 0.14); }
+.chat-message.own .chat-bubble { color: var(--text); }
+.form-error,
+.import-error { color: var(--red); }
+.tag-loss { color: var(--red); }
+.board-frame {
+  box-shadow:
+    0 0 0 1px rgba(var(--ink-rgb), 0.09),
+    0 26px 60px rgba(0, 0, 0, 0.5),
+    0 0 80px color-mix(in srgb, var(--board-accent) 7%, transparent);
+}
+.mode-card:hover { box-shadow: 0 26px 60px rgba(0, 0, 0, 0.45); }
+
+/* ------------------------------------------------------------------ light mode surfaces */
+
+html[data-color-mode='light'] {
+  color-scheme: light;
+}
+
+html[data-color-mode='light'] .board-frame {
+  box-shadow:
+    0 0 0 1px rgba(var(--ink-rgb), 0.14),
+    0 22px 48px rgba(25, 35, 30, 0.2),
+    0 0 60px color-mix(in srgb, var(--board-accent) 10%, transparent);
+}
+html[data-color-mode='light'] .hero-board .board-frame { box-shadow: 0 0 0 1px rgba(var(--ink-rgb), 0.16); }
+html[data-color-mode='light'] .hero-board { box-shadow: 0 34px 80px rgba(25, 35, 30, 0.2), 0 0 0 1px color-mix(in srgb, var(--lime) 10%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.6); }
+html[data-color-mode='light'] .mode-card:hover { box-shadow: 0 22px 50px rgba(25, 35, 30, 0.16); }
+html[data-color-mode='light'] .hero-float { box-shadow: 0 18px 44px rgba(25, 35, 30, 0.18); }
+html[data-color-mode='light'] .hero-glow { opacity: 0.55; }
+
+html[data-color-mode='light'] .player-clock:not(.active) {
+  background: rgba(255, 255, 255, 0.62);
+  color: var(--text-2);
+  border-color: rgba(var(--ink-rgb), 0.12);
+}
+html[data-color-mode='light'] .eval-bar {
+  background: rgba(var(--ink-rgb), 0.16);
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.14);
+  border-color: rgba(var(--ink-rgb), 0.16);
+}
+html[data-color-mode='light'] .promotion-backdrop { background: rgba(var(--ink-rgb), 0.3); }
+html[data-color-mode='light'] .promotion-btn { background: rgba(255, 255, 255, 0.72); }
+html[data-color-mode='light'] .tag-on-light,
+html[data-color-mode='light'] .tag-on-neutral { background: rgba(16, 26, 20, 0.86); color: #f0f7ec; }
+html[data-color-mode='light'] .tag-on-dark { background: rgba(250, 252, 247, 0.94); color: #101a12; }
+
+html[data-color-mode='light'] .move-btn.quality-blunder:not(.active) { color: #b3202f; }
+html[data-color-mode='light'] .move-btn.quality-mistake:not(.active) { color: #b8420f; }
+html[data-color-mode='light'] .move-btn.quality-inaccuracy:not(.active) { color: #8f6206; }
+html[data-color-mode='light'] .move-btn.quality-inaccuracy:not(.active) { color: #8f6206; }
+html[data-color-mode='light'] .float-eval-row b { color: var(--lime); }
+
+html[data-color-mode='light'] .field input,
+html[data-color-mode='light'] .field textarea,
+html[data-color-mode='light'] .chat-form input,
+html[data-color-mode='light'] .invite-row input,
+html[data-color-mode='light'] .profile-field input {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(var(--ink-rgb), 0.16);
+}
+html[data-color-mode='light'] .field input:focus,
+html[data-color-mode='light'] .field textarea:focus,
+html[data-color-mode='light'] .chat-form input:focus,
+html[data-color-mode='light'] .invite-row input:focus,
+html[data-color-mode='light'] .profile-field input:focus {
+  background: #ffffff;
+  border-color: color-mix(in srgb, var(--lime) 55%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--lime) 14%, transparent);
+}
+html[data-color-mode='light'] .table-code { background: rgba(255, 255, 255, 0.7); }
+html[data-color-mode='light'] .room-code-big { background: rgba(255, 255, 255, 0.75); }
+html[data-color-mode='light'] .waiting-overlay { background: rgba(244, 241, 232, 0.78); }
+
+html[data-color-mode='light'] .switch { background: rgba(var(--ink-rgb), 0.18); }
+html[data-color-mode='light'] .switch-thumb { background: #ffffff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); }
+html[data-color-mode='light'] .mini-switch { background: rgba(var(--ink-rgb), 0.18); }
+html[data-color-mode='light'] .mini-switch span { background: #ffffff; }
+
+html[data-color-mode='light'] .segmented { background: rgba(var(--ink-rgb), 0.05); }
+html[data-color-mode='light'] .nav-links { background: rgba(var(--ink-rgb), 0.05); }
+html[data-color-mode='light'] .side-tabs { background: rgba(var(--ink-rgb), 0.05); }
+html[data-color-mode='light'] .engine-pill { background: rgba(var(--ink-rgb), 0.04); }
+
+html[data-color-mode='light'] .online-dot { border-color: var(--panel-solid); }
+html[data-color-mode='light'] .empty-orbit { background: var(--panel-solid); }
+html[data-color-mode='light'] .empty-center { background: linear-gradient(150deg, color-mix(in srgb, var(--lime) 20%, transparent), color-mix(in srgb, var(--teal) 12%, transparent)); box-shadow: 0 20px 44px rgba(25, 35, 30, 0.16); }
+
+html[data-color-mode='light'] .chat-message.own .chat-bubble { background: color-mix(in srgb, var(--lime) 13%, transparent); border-color: color-mix(in srgb, var(--lime) 26%, transparent); }
+html[data-color-mode='light'] .chat-system { background: rgba(var(--ink-rgb), 0.06); }
+html[data-color-mode='light'] .chat-bubble { background: rgba(var(--ink-rgb), 0.07); }
+
+html[data-color-mode='light'] .board-tab { background: rgba(255, 255, 255, 0.55); }
+html[data-color-mode='light'] .board-tabs { background: rgba(var(--ink-rgb), 0.045); }
+html[data-color-mode='light'] .board-tab.active { background: var(--panel-solid); }
+
+html[data-color-mode='light'] .backdrop-grid {
+  background-image:
+    linear-gradient(rgba(var(--ink-rgb), 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(var(--ink-rgb), 0.04) 1px, transparent 1px);
+}
+html[data-color-mode='light'] .backdrop-orb { opacity: 0.32; filter: blur(100px); }
+
+html[data-color-mode='light'] ::selection { background: color-mix(in srgb, var(--lime) 26%, transparent); color: var(--text); }
+html[data-color-mode='light'] .toast { border-color: rgba(var(--ink-rgb), 0.16); }
+html[data-color-mode='light'] .btn-secondary { --btn-bg: rgba(var(--ink-rgb), 0.05); --btn-bd: rgba(var(--ink-rgb), 0.2); }
+html[data-color-mode='light'] .btn-secondary:hover:not(:disabled) { background: rgba(var(--ink-rgb), 0.09); border-color: rgba(var(--ink-rgb), 0.3); }
+html[data-color-mode='light'] .modal-card { border-color: rgba(var(--ink-rgb), 0.16); }
+html[data-color-mode='light'] .theme-preview { border-color: rgba(var(--ink-rgb), 0.2); }
+html[data-color-mode='light'] .player-avatar.online-avatar.color-b { color: #e9f2ec; }
+html[data-color-mode='light'] .color-dot.black { background: #26302c; }
+
+html[data-color-mode='light'] .result-chip { color: var(--amber); }
+html[data-color-mode='light'] .status-dot.waiting,
+html[data-color-mode='light'] .conn-pill.online { background: color-mix(in srgb, var(--lime) 10%, transparent); }
